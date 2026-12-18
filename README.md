@@ -1,5 +1,3 @@
-# John Okeke
-
 Software engineer in Jalingo, Nigeria, building web products since 2018. I lead a small engineering team delivering software for government and private clients.
 
 **Building now**
